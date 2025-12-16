@@ -251,12 +251,14 @@ Description: The main chat interface where users can ask questions about the car
 Description: Form to add a new car to the inventory with all specifications.
 
 ### 3. Searching Cars
-![Search Interface](./media/usage_screens/search_cars.png)
+![Search Interface](media/usage_screens/search_cars.png)
 
 Description: Advanced search functionality to filter cars by various criteria.
 
 ### 4. AI Response Example
-![AI Response](./docs/screenshots/ai-response.png)
+![AI Response1](./media/usage_screens/ai_response1.png)
+
+![AI Response2](./media/usage_screens/ai_response2.png)
 
 Description: Example of the AI assistant responding to a user query about car statistics.
 
