@@ -2,8 +2,9 @@ from google import genai
 from google.genai.types import GenerateContentConfig
 from app.gemini_llm.system_prompts import system_query_prompt, system_summary_prompt
 from app.gemini_llm.util import clean_markdown_response
+from app.config import GEMINI_API_KEY
 
-client = genai.Client()
+client = genai.Client(api_key=GEMINI_API_KEY)
 model_name = "gemini-2.5-flash-lite"
 
 def create_query(prompt: str):
